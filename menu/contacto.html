@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Rincon de Tommy</title>
+    <link rel="stylesheet" href="../estilos/styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h2>El Rincon de</h2> <h1>Tommy 🐈♥️🐾</h1></div>
+            <div class="menu">
+             <button id="btn-menu">☰</button>
+               <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li>
+                    <a href="productos.html">Productos</a>
+                    <ul class="submenu">
+                        <li><a href="productos.html#alimentos">Alimentos</a></li>
+                        <li><a href="productos.html#arenas">Arenas</a></li>
+                        <li><a href="productos.html#cajas">Cajas de arena</a></li>
+                        <li><a href="productos.html#juguetes">Juguetes</a></li>
+                        <li><a href="productos.html#accesorios">Accesorios</a></li>
+                    </ul>
+                </li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="carrito.html">Carrito</a></li>
+               </ul>
+            </div>
+        </nav>
+     </header>
+     <main>
+        <section>
+                <h1>¡Estamos aquí para ayudarte!</h1>
+                <p>
+                    En El Rincon de Tommy queremos brindarte la mejor atención.
+                </p>
+                <p>
+                    Si tienes alguna pregunta sobre nuestros productos 
+                    o necesitas mas información, puedes comunicarte con nosotros 
+                    mediante el siguiente formulario.
+                </p>
+        </section>
+        <section>
+            <h2>Información contacto</h2>
+            <p><strong>Tienda:</strong> El Rincon de Tommy</p>
+            <p><strong>Correo:</strong>contacto@elrincondetommy.com</p>
+            <p><strong>Horario:</strong>Lunes a viernes</p>
+        </section>
+        <section>
+            <h2>Envianos un mensaje</h2>
+            <form>
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" name="nombre"
+                placeholder="Escribe tu nombre" required>
+
+                <label for="correo">Correo electronico:</label>
+                <input type="email" id="correo" name="correo"
+                placeholder="Escribe tu correo" required>
+
+                <label for="asunto">Asunto:</label>
+                <input type="text" id="asunto" name="asunto"
+                placeholder="Motivo del mensaje" required>
+
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje"
+                rows="5"
+                placeholder="Escribe tu mensaje aqui..." required></textarea>
+                <button type="submit">Enviar mensaje</button>
+            </form>
+        </section>
+     </main>
+     <footer>
+        <p>&copy; 2026 El Rincon de Tommy</p>
+        <p>Proyecto academico - Instituto LIFE</p>
+     </footer>
+     <script src="../JavaScript/java.js"></script>
+</body>
+</html>

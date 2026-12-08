@@ -1,0 +1,589 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root {
+    --morado: #292638;
+    --lavanda: #E7DDF1;
+    --blanco: #FFFFFF;
+    --gris: #F4F1F7;
+    --morado-claro: #6f5a83;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--gris);
+    color: var(--morado);
+}
+
+header {
+    background-color: var(--morado);
+    color: var(--blanco);
+    padding: 15px 30px; 
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+}
+.logo h1 { font-size: 28px; }
+.logo h2 { font-size: 18px; }
+
+.menu > ul{
+    display: flex;
+    align-items: center;
+    list-style:none;
+    gap: 5px;
+
+}
+.menu > ul >li > a{
+    text-decoration: none;
+    color:var(--blanco);
+    font-size: 18px;
+    padding: 5px 5px;
+    border-radius: 15px;
+}
+.menu > ul >li > a:hover{
+    background-color: var(--morado-claro);
+}
+.submenu{
+    display: none;
+    position: absolute;
+    list-style: none;
+    padding: 25px;
+    background-color: var(--morado);
+    border-radius: 20px;
+}
+.submenu :hover{
+    background-color: var(--morado-claro);
+}
+.submenu a{
+    text-decoration: none;
+    color: var(--blanco);
+    font-size: 18px;
+    padding: 5px 5px;
+
+}
+.menu >ul > li:hover .submenu{
+    display: block;
+}
+.texto-portada {
+    max-width: 500px;
+}
+.texto-portada h1 {
+    font-family: georgia, serif;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.imagen-portada img {
+    width: 100%;
+    max-width: 420px;
+    object-fit: cover;
+    border-radius: 200px;
+}
+.boton-productos{
+    display:inline-block;
+    background-color: var(--morado);
+    color: var(--blanco);
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 8px;
+}
+.boton-productos:hover{
+    background-color: var(--morado-claro);
+}
+
+.seccion-categorias{
+    padding: 45px 8%;
+    text-align: center;
+}
+.seccion-categorias h2{
+    font-family: georgia, serif;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+.categorias{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+}
+.categoria{
+    background-color: var(--blanco);
+    padding: 15px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: var(--morado);
+}
+.categoria img{
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.categoria h3{
+    margin-top: 12px;
+    font-size: 17px;
+}
+.categoria:hover{
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+.seccion-productos {
+    padding: 45px 8%;
+    text-align: center;
+}
+
+.seccion-productos h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.productos-destacados {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.producto {
+    background-color: var(--blanco);
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.673);
+}
+
+.producto:hover {
+    box-shadow: 0 5px 14px rgba(231, 162, 220, 0.893);
+}
+.producto img {
+    width: 100%;
+    height: 170px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+.producto h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+.producto span {
+    display: block;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+.producto button {
+    background-color: var(--morado);
+    color: var(--blanco);
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+}
+.producto button:hover {
+    background-color: var(--morado-claro);
+}
+footer {
+    background-color: var(--morado);
+    color:var(--blanco);
+    text-align: center;
+    padding: 25px; 
+}
+
+main > section:first-child {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: var(--lavanda);
+}
+
+main > section:first-child h1 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+main > section:first-child p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+main > section:nth-child(2) {
+    text-align: center;
+    padding: 35px 20px;
+}
+
+main > section:nth-child(2) h2 {
+    font-family: Georgia, serif;
+    margin-bottom: 20px;
+}
+
+main > section:nth-child(2) ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style: none;
+}
+
+main > section:nth-child(2) a {
+    display: block;
+    background-color: var(--morado);
+    color: var(--blanco);
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+}
+
+main > section:nth-child(2) a:hover {
+    background-color: var(--morado-claro);
+}
+
+main > section:nth-child(n+3) {
+    padding: 35px 8%;
+    scroll-margin-top: 90px;
+}
+
+main > section:nth-child(n+3) h2 {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--lavanda);
+}
+
+main > section:nth-child(n+3) > div {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+main article {
+    background-color: var(--blanco);
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+main article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 14px rgba(0, 0, 0, 0.15);
+}
+
+main article img {
+    width: 100%;
+    height: 160px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+main article h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+main article p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+main article button {
+    background-color: var(--morado);
+    color: var(--blanco);
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+main article button:hover {
+    background-color: var(--morado-claro);
+}
+
+main > section:nth-child(3) {
+    max-width: 600px;
+    margin: 20px auto 40px;
+    padding: 25px;
+    background-color: var(--blanco);
+    border-radius: 12px;
+}
+main > section:nth-child(3) h2{
+    font-family: Georgia, serif;
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+form label{
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+form input, form textarea{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid var(--morado);
+    border-radius: 15px;
+    font-size: 15px;
+}
+.total-carrito p{
+    display: flex;
+    justify-content: center;
+    margin: 15px;
+} 
+.total-carrito h3{
+    display: flex;
+    justify-content: center;
+    margin: 15px;
+}
+
+.total-carrito a{
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+    background-color: var(--morado);
+    color: var(--blanco);
+    text-decoration: none;
+    border-radius: 15px;
+    font-size: 15px;
+}
+.total-carrito a:hover{
+    background-color: var(--morado-claro);
+}
+
+/* =========================================================
+   RESPONSIVE SOLO PARA CELULARES
+   Pegar al FINAL de estilos/styles.css (debajo de todo lo que ya tienes).
+   Todo lo móvil está dentro de @media, así que en computadoras
+   el diseño se queda exactamente igual.
+   ========================================================= */
+
+/* El botón hamburguesa NO se ve en computadoras */
+#btn-menu {
+    display: none;
+}
+
+@media (max-width: 768px) {
+
+    /* ---------- Encabezado + menú hamburguesa ---------- */
+    header {
+        padding: 10px 15px;
+    }
+
+    .logo {
+        flex-shrink: 1;
+        flex-wrap: wrap;
+        gap: 0 6px;
+    }
+    .logo h1 { font-size: 20px; }
+    .logo h2 { font-size: 14px; }
+
+    #btn-menu {
+        display: block;
+        background: none;
+        border: none;
+        color: var(--blanco);
+        font-size: 30px;
+        line-height: 1;
+        padding: 4px 10px;
+        cursor: pointer;
+    }
+
+    /* El menú queda oculto hasta que se toque el botón */
+    .menu > ul {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 10px 15px 15px;
+        background-color: var(--morado);
+        box-shadow: 0 8px 12px rgba(0, 0, 0, 0.3);
+        max-height: calc(100vh - 70px);
+        overflow-y: auto;
+    }
+    .menu.abierto > ul {
+        display: flex;
+    }
+
+    .menu > ul > li > a {
+        display: block;
+        font-size: 17px;
+        padding: 12px 10px;
+    }
+
+    /* En celular no existe "hover": el submenú se ve siempre dentro del menú abierto */
+    .submenu {
+        display: block;
+        position: static;
+        padding: 0 0 0 15px;
+        background-color: transparent;
+        border-radius: 0;
+    }
+    .submenu a {
+        display: block;
+        font-size: 16px;
+        padding: 10px;
+    }
+
+    /* ---------- Portada (inicio) ---------- */
+    .portada {
+        flex-direction: column;
+        gap: 20px;
+        min-height: auto;
+    }
+    .texto-portada {
+        max-width: 100%;
+    }
+    .imagen-portada {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+    .imagen-portada img {
+        max-width: 300px;
+    }
+
+    /* Primera sección de cada página (portada / título de la página) */
+    main > section:first-child {
+        padding: 30px 20px;
+    }
+    main > section:first-child h1 {
+        font-size: 26px;
+        margin-bottom: 15px;
+    }
+    main > section:first-child p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    /* ---------- Segunda sección (categorías / enlaces / carrito) ---------- */
+    main > section:nth-child(2) {
+        padding: 25px 15px;
+    }
+    main > section:nth-child(2) h2 {
+        font-size: 22px;
+        margin-bottom: 18px;
+    }
+    main > section:nth-child(2) ul {
+        gap: 10px;
+    }
+    main > section:nth-child(2) a.categoria {
+        padding: 10px;
+    }
+
+    /* Categorías del inicio: 2 columnas */
+    .seccion-categorias {
+        padding: 30px 5%;
+    }
+    .categorias {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+    .categoria h3 {
+        font-size: 15px;
+    }
+    /* La quinta categoría queda sola: se centra */
+    .categoria:last-child {
+        grid-column: 1 / -1;
+        justify-self: center;
+        width: calc(50% - 6px);
+    }
+
+    /* ---------- Secciones de productos ---------- */
+    main > section:nth-child(n+3) {
+        padding: 25px 5%;
+    }
+    main > section:nth-child(n+3) h2 {
+        font-size: 22px;
+        margin-bottom: 18px;
+    }
+    main > section:nth-child(n+3) > div,
+    .productos-destacados {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+    /* La 3ra sección de cada página es una "caja" blanca: le damos aire a los lados */
+    main > section:nth-child(3) {
+        margin: 15px 12px 30px;
+        padding: 18px 15px;
+    }
+
+    /* Tarjetas */
+    .producto,
+    main article {
+        padding: 12px;
+    }
+    .producto img,
+    main article img {
+        height: 130px;
+    }
+    .producto h3,
+    main article h3 {
+        font-size: 15px;
+    }
+    .producto span {
+        font-size: 16px;
+    }
+    main article p {
+        font-size: 13px;
+    }
+    .producto button,
+    main > section:nth-child(n+3) article > button {
+        width: 100%;
+        padding: 10px 8px;
+        font-size: 14px;
+    }
+
+    /* ---------- Carrito ---------- */
+    #productos-carrito article {
+        margin-bottom: 12px;
+    }
+    .total-carrito a {
+        font-size: 15px;
+    }
+
+    /* ---------- Formulario de contacto ---------- */
+    form input,
+    form textarea {
+        font-size: 16px; /* evita el zoom automático en iPhone */
+        padding: 10px;
+    }
+    form button {
+        width: 100%;
+        padding: 12px;
+        font-size: 16px;
+    }
+
+    /* ---------- Pie de página ---------- */
+    footer {
+        padding: 20px 15px;
+        font-size: 14px;
+    }
+}
+
+/* ---------- Celulares pequeños: productos en 1 columna ---------- */
+@media (max-width: 480px) {
+    main > section:nth-child(n+3) > div,
+    .productos-destacados {
+        grid-template-columns: 1fr;
+    }
+    .producto img,
+    main article img {
+        height: 160px;
+    }
+}
